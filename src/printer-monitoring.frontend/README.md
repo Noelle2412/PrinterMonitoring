@@ -1,16 +1,16 @@
-# PrinterMonitoringFrontend
+# Printer monitoring frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.1.
+An Angular dashboard for the PrinterMonitoring backend. It lists printer snapshots, refreshes fleet data every 10 seconds, and provides a per-printer overview with live sensor readings and start, stop, pause, reset, and resume controls.
 
 ## Development server
 
-To start a local development server, run:
+Start the backend on `http://localhost:5299`, then run the frontend:
 
 ```bash
-ng serve
+npm start
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open `http://localhost:4200/`. The Angular development server proxies `/api` requests to the backend at `http://localhost:5299`. The production frontend expects `/api` to be routed to the backend by the hosting environment.
 
 ## Code scaffolding
 

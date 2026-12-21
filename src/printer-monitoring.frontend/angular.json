@@ -64,7 +64,8 @@
               "buildTarget": "printer-monitoring-frontend:build:production"
             },
             "development": {
-              "buildTarget": "printer-monitoring-frontend:build:development"
+              "buildTarget": "printer-monitoring-frontend:build:development",
+              "proxyConfig": "proxy.conf.json"
             }
           },
           "defaultConfiguration": "development"

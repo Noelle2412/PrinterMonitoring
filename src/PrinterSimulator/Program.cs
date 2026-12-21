@@ -49,70 +49,59 @@ builder
         var production = nodes.AddFolder("Production", printer.Node.NodeId);
         var sensors = nodes.AddFolder("Sensors", printer.Node.NodeId);
 
-        // Reading Values
-        var pollingInterval = TimeSpan.FromMilliseconds(250);
+        nodes.AddVariable<string>("PrinterId", identification.Node.NodeId)
+            .Bind(out IValueUpdater<string> printerIdUpdater);
+        nodes.AddVariable<string>("Manufacturer", identification.Node.NodeId)
+            .Bind(out IValueUpdater<string> manufacturerUpdater);
+        nodes.AddVariable<string>("Model", identification.Node.NodeId)
+            .Bind(out IValueUpdater<string> modelUpdater);
+        nodes.AddVariable<int>("State", status.Node.NodeId)
+            .Bind(out IValueUpdater<int> stateUpdater);
+        nodes.AddVariable<bool>("IsOnline", status.Node.NodeId)
+            .Bind(out IValueUpdater<bool> isOnlineUpdater);
+        nodes.AddVariable<bool>("HasError", status.Node.NodeId)
+            .Bind(out IValueUpdater<bool> hasErrorUpdater);
+        nodes.AddVariable<string>("ErrorMessage", status.Node.NodeId)
+            .Bind(out IValueUpdater<string> errorMessageUpdater);
+        nodes.AddVariable<string>("CurrentJob", production.Node.NodeId)
+            .Bind(out IValueUpdater<string> currentJobUpdater);
+        nodes.AddVariable<double>("Progress", production.Node.NodeId)
+            .Bind(out IValueUpdater<double> progressUpdater);
+        nodes.AddVariable<int>("PrintedItems", production.Node.NodeId)
+            .Bind(out IValueUpdater<int> printedItemsUpdater);
+        nodes.AddVariable<int>("TargetItems", production.Node.NodeId)
+            .Bind(out IValueUpdater<int> targetItemsUpdater);
+        nodes.AddVariable<double>("Temperature", sensors.Node.NodeId)
+            .Bind(out IValueUpdater<double> temperatureUpdater);
+        nodes.AddVariable<double>("PaperLevel", sensors.Node.NodeId)
+            .Bind(out IValueUpdater<double> paperLevelUpdater);
+        nodes.AddVariable<string>("InkLevel", sensors.Node.NodeId)
+            .Bind(out IValueUpdater<string> inkLevelUpdater);
+
         nodes
-            .Simulation(pollingInterval)
+            .Simulation(TimeSpan.FromMilliseconds(250))
             .OnTick(
                 (ctx, elapsed) =>
                 {
                     snapshotCache.Refresh();
+                    var snapshot = snapshotCache.Current;
+                    printerIdUpdater.SetValue(snapshot.PrinterId);
+                    manufacturerUpdater.SetValue(snapshot.Manufacturer);
+                    modelUpdater.SetValue(snapshot.Model);
+                    stateUpdater.SetValue((int)snapshot.Status);
+                    isOnlineUpdater.SetValue(snapshot.IsOnline);
+                    hasErrorUpdater.SetValue(snapshot.HasError);
+                    errorMessageUpdater.SetValue(snapshot.ErrorMessage);
+                    currentJobUpdater.SetValue(snapshot.CurrentJob);
+                    progressUpdater.SetValue(snapshot.Progress);
+                    printedItemsUpdater.SetValue(snapshot.PrintedItems);
+                    targetItemsUpdater.SetValue(snapshot.TargetItems);
+                    temperatureUpdater.SetValue(snapshot.Temperature);
+                    paperLevelUpdater.SetValue(snapshot.PaperLevel);
+                    inkLevelUpdater.SetValue(
+                        System.Text.Json.JsonSerializer.Serialize(snapshot.InkLevels.ToDictionary())
+                    );
                 }
-            );
-
-        // Identification
-        nodes
-            .AddVariable<string>("PrinterId", identification.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.PrinterId);
-        nodes
-            .AddVariable<string>("Manufacturer", identification.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.Manufacturer);
-        nodes
-            .AddVariable<string>("Model", identification.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.Model);
-
-        // Status
-        nodes
-            .AddVariable<int>("State", status.Node.NodeId)
-            .PollEvery(pollingInterval, () => (int)snapshotCache.Current.Status);
-        nodes
-            .AddVariable<bool>("IsOnline", status.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.IsOnline);
-        nodes
-            .AddVariable<bool>("HasError", status.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.HasError);
-        nodes
-            .AddVariable<string>("ErrorMessage", status.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.ErrorMessage);
-
-        // Production
-        nodes
-            .AddVariable<string>("CurrentJob", production.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.CurrentJob);
-        nodes
-            .AddVariable<double>("Progress", production.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.Progress);
-        nodes
-            .AddVariable<int>("PrintedItems", production.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.PrintedItems);
-        nodes
-            .AddVariable<int>("TargetItems", production.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.TargetItems);
-
-        // Sensors
-        nodes
-            .AddVariable<double>("Temperature", sensors.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.Temperature);
-        nodes
-            .AddVariable<double>("PaperLevel", sensors.Node.NodeId)
-            .PollEvery(pollingInterval, () => snapshotCache.Current.PaperLevel);
-        nodes
-            .AddVariable<string>("InkLevel", sensors.Node.NodeId)
-            .PollEvery(
-                pollingInterval,
-                () => System.Text.Json.JsonSerializer.Serialize(
-                    snapshotCache.Current.InkLevels.ToDictionary()
-                )
             );
 
         // Methods

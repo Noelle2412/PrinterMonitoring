@@ -63,3 +63,4 @@ C:\Users\aisch\AppData\Local\Temp\PrinterSimulatorVerifyOutput\PrinterSimulator.
 C:\Users\aisch\AppData\Local\Temp\PrinterSimulatorVerifyOutput\PrinterSimulator.runtimeconfig.dev.json
 C:\Users\aisch\AppData\Local\Temp\PrinterSimulatorVerifyOutput\PrinterSimulator.dll
 C:\Users\aisch\AppData\Local\Temp\PrinterSimulatorVerifyOutput\PrinterSimulator.pdb
+C:\Users\aisch\source\repos\PrinterMonitoring\src\PrinterSimulator\obj\Debug\net11.0\PrinterSimulator.sourcelink.json

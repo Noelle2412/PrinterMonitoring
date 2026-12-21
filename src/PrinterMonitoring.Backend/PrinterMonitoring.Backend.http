@@ -1,0 +1,6 @@
+@PrinterMonitoring.Backend_HostAddress = http://localhost:5299
+
+GET {{PrinterMonitoring.Backend_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
