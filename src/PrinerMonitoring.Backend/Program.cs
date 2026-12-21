@@ -32,6 +32,7 @@ builder.Services.Configure<PrinterConnectionOptions>(
     builder.Configuration.GetSection("PrinterConnections")
 );
 builder.Services.AddSingleton<PrinterNodeDiscovery>();
+builder.Services.AddSingleton<PrinterCommandService>();
 builder.Services.AddHostedService<PrinterMonitoringWorker>();
 var app = builder.Build();
 

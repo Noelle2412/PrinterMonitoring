@@ -3,6 +3,12 @@
 namespace PrinterMonitoring.Backend.Models;
 
 public record PrinterNodeIds(
+    NodeId Printer,
+    NodeId Start,
+    NodeId Pause,
+    NodeId Resume,
+    NodeId Stop,
+    NodeId Reset,
     NodeId PrinterId,
     NodeId Manufacturer,
     NodeId Model,

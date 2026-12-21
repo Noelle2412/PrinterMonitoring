@@ -13,7 +13,7 @@ public class PrinterNodeDiscovery
             BrowseDirection = BrowseDirection.Forward,
             ReferenceTypeId = ReferenceTypeIds.HierarchicalReferences,
             IncludeSubtypes = true,
-            NodeClassMask = (uint)(NodeClass.Object | NodeClass.Variable),
+            NodeClassMask = (uint)(NodeClass.Object | NodeClass.Variable | NodeClass.Method),
         };
 
         NodeId printer = await FindChildAsync(
@@ -39,6 +39,12 @@ public class PrinterNodeDiscovery
         NodeId sensors = await FindChildAsync(browser, printer, "Sensors", session, cT);
 
         return new PrinterNodeIds(
+            Printer: printer,
+            Start: await FindChildAsync(browser, printer, "Start", session, cT),
+            Pause: await FindChildAsync(browser, printer, "Pause", session, cT),
+            Resume: await FindChildAsync(browser, printer, "Resume", session, cT),
+            Stop: await FindChildAsync(browser, printer, "Stop", session, cT),
+            Reset: await FindChildAsync(browser, printer, "Reset", session, cT),
             PrinterId: await FindChildAsync(browser, identification, "PrinterId", session, cT),
             Manufacturer: await FindChildAsync(
                 browser,

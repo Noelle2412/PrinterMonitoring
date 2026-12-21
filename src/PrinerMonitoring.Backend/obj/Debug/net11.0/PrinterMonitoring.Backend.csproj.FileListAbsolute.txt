@@ -75,3 +75,5 @@ C:\Users\aisch\AppData\Local\Temp\PrinterBackendVerifyOutput\PrinterMonitoring.B
 C:\Users\aisch\AppData\Local\Temp\PrinterBackendVerifyOutput\PrinterMonitoring.Backend.runtimeconfig.dev.json
 C:\Users\aisch\AppData\Local\Temp\PrinterBackendVerifyOutput\PrinterMonitoring.Backend.dll
 C:\Users\aisch\AppData\Local\Temp\PrinterBackendVerifyOutput\PrinterMonitoring.Backend.pdb
+C:\Users\aisch\source\repos\PrinterMonitoring\src\PrinerMonitoring.Backend\obj\Debug\net11.0\PrinterMonitoring.Backend.sourcelink.json
+C:\Users\aisch\source\repos\PrinterMonitoring\src\PrinerMonitoring.Backend\obj\Debug\net11.0\staticwebassets.upToDateCheck.txt
