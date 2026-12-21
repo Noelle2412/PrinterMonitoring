@@ -1,0 +1,800 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "PrinterSimulator/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Hosting": "11.0.1",
+          "OPCFoundation.NetStandard.Opc.Ua.Server": "2.0.4"
+        },
+        "runtime": {
+          "PrinterSimulator.dll": {}
+        }
+      },
+      "BitFaster.Caching/2.6.1": {
+        "runtime": {
+          "lib/net10.0/BitFaster.Caching.dll": {
+            "assemblyVersion": "2.6.1.0",
+            "fileVersion": "2.6.1.0",
+            "localPath": "BitFaster.Caching.dll"
+          }
+        }
+      },
+      "Microsoft.Bcl.TimeProvider/11.0.1": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Bcl.TimeProvider.dll": {
+            "assemblyVersion": "11.0.0.1",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Bcl.TimeProvider.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.AmbientMetadata.Application/11.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.AmbientMetadata.Application.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.100.26.60712",
+            "localPath": "Microsoft.Extensions.AmbientMetadata.Application.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Compliance.Abstractions/11.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.ObjectPool": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Compliance.Abstractions.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.100.26.60712",
+            "localPath": "Microsoft.Extensions.Compliance.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration/11.0.1": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.CommandLine/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.CommandLine.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.CommandLine.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.EnvironmentVariables/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.EnvironmentVariables.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.EnvironmentVariables.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.FileExtensions/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.FileProviders.Physical": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.FileExtensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.FileExtensions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Json/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.Configuration.FileExtensions": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.Json.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.UserSecrets/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Json": "11.0.1",
+          "Microsoft.Extensions.FileProviders.Physical": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.UserSecrets.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.UserSecrets.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/11.0.1": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.AutoActivation/11.1.0": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.DependencyInjection.AutoActivation.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.100.26.60712",
+            "localPath": "Microsoft.Extensions.DependencyInjection.AutoActivation.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Diagnostics.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Diagnostics.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Physical/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.FileSystemGlobbing": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.FileProviders.Physical.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.FileProviders.Physical.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileSystemGlobbing/11.0.1": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.FileSystemGlobbing.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.FileSystemGlobbing.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Hosting/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.Configuration.Binder": "11.0.1",
+          "Microsoft.Extensions.Configuration.CommandLine": "11.0.1",
+          "Microsoft.Extensions.Configuration.EnvironmentVariables": "11.0.1",
+          "Microsoft.Extensions.Configuration.FileExtensions": "11.0.1",
+          "Microsoft.Extensions.Configuration.Json": "11.0.1",
+          "Microsoft.Extensions.Configuration.UserSecrets": "11.0.1",
+          "Microsoft.Extensions.DependencyInjection": "11.0.1",
+          "Microsoft.Extensions.Diagnostics": "11.0.1",
+          "Microsoft.Extensions.FileProviders.Physical": "11.0.1",
+          "Microsoft.Extensions.Logging": "11.0.1",
+          "Microsoft.Extensions.Logging.Configuration": "11.0.1",
+          "Microsoft.Extensions.Logging.Console": "11.0.1",
+          "Microsoft.Extensions.Logging.Debug": "11.0.1",
+          "Microsoft.Extensions.Logging.EventLog": "11.0.1",
+          "Microsoft.Extensions.Logging.EventSource": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Hosting.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Hosting.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Http/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Diagnostics": "11.0.1",
+          "Microsoft.Extensions.Logging": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Http.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Http.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Configuration/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.Configuration.Binder": "11.0.1",
+          "Microsoft.Extensions.Logging": "11.0.1",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Logging.Configuration.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Console/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "11.0.1",
+          "Microsoft.Extensions.Logging.Configuration": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.Console.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Logging.Console.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Debug/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.Debug.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Logging.Debug.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.EventLog/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "11.0.1",
+          "Microsoft.Extensions.Logging.Configuration": "11.0.1",
+          "System.Diagnostics.EventLog": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.EventLog.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Logging.EventLog.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.EventSource/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Logging.EventSource.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Logging.EventSource.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.ObjectPool/11.0.1": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.ObjectPool.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.ObjectPool.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options.ConfigurationExtensions/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Binder": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Options.ConfigurationExtensions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Telemetry/11.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.AmbientMetadata.Application": "11.1.0",
+          "Microsoft.Extensions.DependencyInjection.AutoActivation": "11.1.0",
+          "Microsoft.Extensions.Logging.Configuration": "11.0.1",
+          "Microsoft.Extensions.ObjectPool": "11.0.1",
+          "Microsoft.Extensions.Telemetry.Abstractions": "11.1.0"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Telemetry.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.100.26.60712",
+            "localPath": "Microsoft.Extensions.Telemetry.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Telemetry.Abstractions/11.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Compliance.Abstractions": "11.1.0",
+          "Microsoft.Extensions.ObjectPool": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Telemetry.Abstractions.dll": {
+            "assemblyVersion": "11.1.0.0",
+            "fileVersion": "11.100.26.60712",
+            "localPath": "Microsoft.Extensions.Telemetry.Abstractions.dll"
+          }
+        }
+      },
+      "OPCFoundation.NetStandard.Opc.Ua.Configuration/2.0.4": {
+        "dependencies": {
+          "BitFaster.Caching": "2.6.1",
+          "Microsoft.Bcl.TimeProvider": "11.0.1",
+          "Microsoft.Extensions.Compliance.Abstractions": "11.1.0",
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.DependencyInjection": "11.0.1",
+          "Microsoft.Extensions.Diagnostics": "11.0.1",
+          "Microsoft.Extensions.Http": "11.0.1",
+          "Microsoft.Extensions.Logging": "11.0.1",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.1",
+          "Microsoft.Extensions.Telemetry": "11.1.0",
+          "Microsoft.Extensions.Telemetry.Abstractions": "11.1.0",
+          "OPCFoundation.NetStandard.Opc.Ua.Core": "2.0.4",
+          "System.Threading.RateLimiting": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Opc.Ua.Configuration.dll": {
+            "assemblyVersion": "2.0.4.0",
+            "fileVersion": "2.0.4.3",
+            "localPath": "Opc.Ua.Configuration.dll"
+          }
+        }
+      },
+      "OPCFoundation.NetStandard.Opc.Ua.Core/2.0.4": {
+        "dependencies": {
+          "BitFaster.Caching": "2.6.1",
+          "Microsoft.Bcl.TimeProvider": "11.0.1",
+          "Microsoft.Extensions.Compliance.Abstractions": "11.1.0",
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.DependencyInjection": "11.0.1",
+          "Microsoft.Extensions.Diagnostics": "11.0.1",
+          "Microsoft.Extensions.Http": "11.0.1",
+          "Microsoft.Extensions.Logging": "11.0.1",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.1",
+          "Microsoft.Extensions.Telemetry": "11.1.0",
+          "Microsoft.Extensions.Telemetry.Abstractions": "11.1.0",
+          "OPCFoundation.NetStandard.Opc.Ua.Core.Types": "2.0.4",
+          "OPCFoundation.NetStandard.Opc.Ua.Security.Certificates": "2.0.4",
+          "System.Threading.RateLimiting": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Opc.Ua.Core.dll": {
+            "assemblyVersion": "2.0.4.0",
+            "fileVersion": "2.0.4.3",
+            "localPath": "Opc.Ua.Core.dll"
+          }
+        }
+      },
+      "OPCFoundation.NetStandard.Opc.Ua.Core.Schema/2.0.4": {
+        "dependencies": {
+          "BitFaster.Caching": "2.6.1",
+          "Microsoft.Bcl.TimeProvider": "11.0.1",
+          "Microsoft.Extensions.Compliance.Abstractions": "11.1.0",
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.DependencyInjection": "11.0.1",
+          "Microsoft.Extensions.Diagnostics": "11.0.1",
+          "Microsoft.Extensions.Http": "11.0.1",
+          "Microsoft.Extensions.Logging": "11.0.1",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.1",
+          "Microsoft.Extensions.Telemetry": "11.1.0",
+          "Microsoft.Extensions.Telemetry.Abstractions": "11.1.0",
+          "OPCFoundation.NetStandard.Opc.Ua.Core": "2.0.4",
+          "System.Threading.RateLimiting": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Opc.Ua.Core.Schema.dll": {
+            "assemblyVersion": "2.0.4.0",
+            "fileVersion": "2.0.4.3",
+            "localPath": "Opc.Ua.Core.Schema.dll"
+          }
+        }
+      },
+      "OPCFoundation.NetStandard.Opc.Ua.Core.Types/2.0.4": {
+        "dependencies": {
+          "Microsoft.Bcl.TimeProvider": "11.0.1",
+          "OPCFoundation.NetStandard.Opc.Ua.Types": "2.0.4"
+        },
+        "runtime": {
+          "lib/net11.0/Opc.Ua.Core.Types.dll": {
+            "assemblyVersion": "2.0.4.0",
+            "fileVersion": "2.0.4.3",
+            "localPath": "Opc.Ua.Core.Types.dll"
+          }
+        }
+      },
+      "OPCFoundation.NetStandard.Opc.Ua.Security.Certificates/2.0.4": {
+        "dependencies": {
+          "OPCFoundation.NetStandard.Opc.Ua.Types": "2.0.4"
+        },
+        "runtime": {
+          "lib/net11.0/Opc.Ua.Security.Certificates.dll": {
+            "assemblyVersion": "2.0.4.0",
+            "fileVersion": "2.0.4.3",
+            "localPath": "Opc.Ua.Security.Certificates.dll"
+          }
+        }
+      },
+      "OPCFoundation.NetStandard.Opc.Ua.Server/2.0.4": {
+        "dependencies": {
+          "BitFaster.Caching": "2.6.1",
+          "Microsoft.Bcl.TimeProvider": "11.0.1",
+          "Microsoft.Extensions.Compliance.Abstractions": "11.1.0",
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.DependencyInjection": "11.0.1",
+          "Microsoft.Extensions.Diagnostics": "11.0.1",
+          "Microsoft.Extensions.Http": "11.0.1",
+          "Microsoft.Extensions.Logging": "11.0.1",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.1",
+          "Microsoft.Extensions.Telemetry": "11.1.0",
+          "Microsoft.Extensions.Telemetry.Abstractions": "11.1.0",
+          "OPCFoundation.NetStandard.Opc.Ua.Configuration": "2.0.4",
+          "OPCFoundation.NetStandard.Opc.Ua.Core": "2.0.4",
+          "OPCFoundation.NetStandard.Opc.Ua.Core.Schema": "2.0.4",
+          "System.Threading.RateLimiting": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Opc.Ua.Server.dll": {
+            "assemblyVersion": "2.0.4.0",
+            "fileVersion": "2.0.4.3",
+            "localPath": "Opc.Ua.Server.dll"
+          }
+        }
+      },
+      "OPCFoundation.NetStandard.Opc.Ua.Types/2.0.4": {
+        "runtime": {
+          "lib/net11.0/Opc.Ua.Types.dll": {
+            "assemblyVersion": "2.0.4.0",
+            "fileVersion": "2.0.4.3",
+            "localPath": "Opc.Ua.Types.dll"
+          }
+        }
+      },
+      "System.Diagnostics.EventLog/11.0.1": {
+        "runtime": {
+          "lib/net11.0/System.Diagnostics.EventLog.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "System.Diagnostics.EventLog.dll"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net11.0/System.Diagnostics.EventLog.Messages.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win/lib/net11.0/System.Diagnostics.EventLog.Messages.dll"
+          },
+          "runtimes/win/lib/net11.0/System.Diagnostics.EventLog.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "runtimes/win/lib/net11.0/System.Diagnostics.EventLog.dll"
+          }
+        }
+      },
+      "System.Threading.RateLimiting/11.0.1": {
+        "runtime": {
+          "lib/net11.0/System.Threading.RateLimiting.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "System.Threading.RateLimiting.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PrinterSimulator/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BitFaster.Caching/2.6.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wFFvDHne7d0mzh70dnryCyCs2YhBG5xGOlKPtObLF7SmtNEqNz3RXKffOcrjpi0IcqrvRgsL/MtH5rU++uK17g==",
+      "path": "bitfaster.caching/2.6.1",
+      "hashPath": "bitfaster.caching.2.6.1.nupkg.sha512"
+    },
+    "Microsoft.Bcl.TimeProvider/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Gw8bQUeaJhATEq2Fs6J+xzXw3ADBnZnwTlNMnfmG6K9xchuZZmNhRkNAunfrJ5Pf9Rvgz3sfV1gz0yAIQlpR9g==",
+      "path": "microsoft.bcl.timeprovider/11.0.1",
+      "hashPath": "microsoft.bcl.timeprovider.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AmbientMetadata.Application/11.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-B1SOsjgqDmfUDdR17zncHrMdoMronwrp0gA1/T3YwCEkCI9lLqmb6Q8J5I3PVkdmwineo8upIN1b/GQZmFQGFw==",
+      "path": "microsoft.extensions.ambientmetadata.application/11.1.0",
+      "hashPath": "microsoft.extensions.ambientmetadata.application.11.1.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Compliance.Abstractions/11.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7dwf+1jIu8UhUDTfalHKus+s2X6Vt1aA/3SrGTaKsk1ArGWXOMgCld4tIjr2Sn2iJm/8QQX4ytQQotxx7mk8Sg==",
+      "path": "microsoft.extensions.compliance.abstractions/11.1.0",
+      "hashPath": "microsoft.extensions.compliance.abstractions.11.1.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/VjBdcu01co8cRUu3MUcuqMSSXQzE03eP1r4awWVvMnuF9e8JLcEz+80NowgNtYXH4tkXM8Iqsa4onUueQq/DA==",
+      "path": "microsoft.extensions.configuration/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H3EzAXLouOgHWykxMOhZso9g4+VR1nn/Wut0xzNerVdNDtaypiIFw6lCV+mChstHLv09LMvrtAV93VRRj2HPSw==",
+      "path": "microsoft.extensions.configuration.binder/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.binder.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.CommandLine/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-y8mdtfZeyYbE7o7xSVsb/bIggDLDgT63Bobqq6PSQdOUHbbXimh89td1OdchwHyLbmE3+q84LbCSeBKkxzn5mw==",
+      "path": "microsoft.extensions.configuration.commandline/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.commandline.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.EnvironmentVariables/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kC6KLiUgExGzMOEX6iTLiPBuN4I7s/yk31Du2R7izMMIBa+W7+Mcpet5JQf5qtPpQqBRpxf8cljRv0KNerH4iw==",
+      "path": "microsoft.extensions.configuration.environmentvariables/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.environmentvariables.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.FileExtensions/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ek73qRRfVnYNfYPc0suYuVA1QgsrRfBeHREMuwauDPwmtqU7NMtd0UoA4UwTBAhuJpn9E+vX/xVY3dOlMGpX3A==",
+      "path": "microsoft.extensions.configuration.fileextensions/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.fileextensions.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Json/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H2sXdCb1BcdtX1Zj5IlgQ89m9UJQOBOBny/1tT2EULNkUSCqzO/ZUMpApvMmF+j5GLDkc4KNH0s15ryGrfg0TA==",
+      "path": "microsoft.extensions.configuration.json/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.json.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.UserSecrets/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HOKyZ1ndHCQZTuFhxf+dWKkzA+Os0sbLl25N70tKSXldJI3VOUx2gSAdwrXwwbdcH/nVr6pugvZhWgNmRyhrLQ==",
+      "path": "microsoft.extensions.configuration.usersecrets/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.usersecrets.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jP60yZEsYAVbGHSGHF8oi/QBdDo+X1D0iH21/19Wv5BcUxhCILwjNS3qMAn+IDLiAceN9wXCvBx1VWUaT6Z4YQ==",
+      "path": "microsoft.extensions.dependencyinjection/11.0.1",
+      "hashPath": "microsoft.extensions.dependencyinjection.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.AutoActivation/11.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-snnCfxbbmfJPPk3pyhaLNkjQKyaZCf8d8QC4gkJpPr4aOmh/9uHqS6SSCvFcbzzpm+O+iAwcy82/91eyeVbBwQ==",
+      "path": "microsoft.extensions.dependencyinjection.autoactivation/11.1.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.autoactivation.11.1.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Diagnostics/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Il0fR2QKoHk06YPID/TXaAeEl4G47tENOjYaDQjeqHnIn2msZlB+G6rmskrCUCVgVy2ip75M7KhWfd36hUgDFg==",
+      "path": "microsoft.extensions.diagnostics/11.0.1",
+      "hashPath": "microsoft.extensions.diagnostics.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Physical/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MOzDh4okptxwQ7V9551qO7FCaAE0onapFxgmceS90Tv0vfTWrBsQGJhc2/1VI7JSR3RXNt5uwDypr4lEMmaj8A==",
+      "path": "microsoft.extensions.fileproviders.physical/11.0.1",
+      "hashPath": "microsoft.extensions.fileproviders.physical.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileSystemGlobbing/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7PcrseiFGDHt8LAGL1gq8CcGvHH/64/UByj8chrbg1UpI11nIg1vxG03UgbWtMZRA36OPbHd1tft/YaN5CXbWg==",
+      "path": "microsoft.extensions.filesystemglobbing/11.0.1",
+      "hashPath": "microsoft.extensions.filesystemglobbing.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Hosting/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AwYoi4WHTDQ+oY6hQllukVmLXYnlPa3pJ3PEm7D8qOqL86xzYQUcraoZNzfD9JkVQCO0/cmtXusZa06saIlijg==",
+      "path": "microsoft.extensions.hosting/11.0.1",
+      "hashPath": "microsoft.extensions.hosting.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Http/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SMPPdEXL6vrJIsnK7ZJ2y86MFAWidiUKvEFv12s9YrcYoHtPg+nx9Ud12WUSfsOMPGY778D9hxjsGoX0KKbrig==",
+      "path": "microsoft.extensions.http/11.0.1",
+      "hashPath": "microsoft.extensions.http.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nhyQtnOfPUumnAzPRRHLUFh9IbKMdjpFnJNVxwTA3k8Z8jgMMb7eUGPNyQgwDwMop+UQUPyuo1D7au4hZYqrPQ==",
+      "path": "microsoft.extensions.logging/11.0.1",
+      "hashPath": "microsoft.extensions.logging.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Configuration/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-j4vIvA1ijmZQuKqh+iANYfc2aXIU+4p9XObsDnY3Ooy0TejW5abfPGG+a5zP6jgYFi4gKsrc1vCOZgyC+YEaAg==",
+      "path": "microsoft.extensions.logging.configuration/11.0.1",
+      "hashPath": "microsoft.extensions.logging.configuration.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Console/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1yGKDsiTifaBWpFWvqMu/4D69Q5B+SIyTtVHNJLag2mxH0oHGGTq2iPfFGzEYJ5BD/x2IYVTIYhhPa2Nlo/gjw==",
+      "path": "microsoft.extensions.logging.console/11.0.1",
+      "hashPath": "microsoft.extensions.logging.console.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Debug/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0IshyxiWKjxbM0ceIE96k7zTnMCWBR60TvGiQITTJrPFjeE5jR/7HMP1xoAjlWamoFDtcedg1MC4uZSsDlo2RQ==",
+      "path": "microsoft.extensions.logging.debug/11.0.1",
+      "hashPath": "microsoft.extensions.logging.debug.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.EventLog/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GFHmRU6OM63Qroac7pUQmjAVBViH4utpByTNaonVdTaqD5J4SkuqojwkFAP3pAuv3F57kh7TN5/H/lftT82svg==",
+      "path": "microsoft.extensions.logging.eventlog/11.0.1",
+      "hashPath": "microsoft.extensions.logging.eventlog.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.EventSource/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Rdf+LHQOn55kkvT0pfpHNs03PqMLTtHwEJ7O5m48ME4GRtLCAbKws7qUaRDAVSH50SOplo+HW1r/VbZoLHWQBQ==",
+      "path": "microsoft.extensions.logging.eventsource/11.0.1",
+      "hashPath": "microsoft.extensions.logging.eventsource.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.ObjectPool/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6ruj+aEpMjIABqhZ4gBZswbEDIVy7pFzFiVekEt0X1nhujD1AL8BGjm9I2XIO+BDn5ZX8/OzSAZu8Dh7s5JuCg==",
+      "path": "microsoft.extensions.objectpool/11.0.1",
+      "hashPath": "microsoft.extensions.objectpool.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options.ConfigurationExtensions/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lUDBVPCPaLANlCJ9HUk/NuifUgzLMF/OpJTnrrY3Dzp4xBZXRKjBDYgEIzdLeFzLtSLdnH/9GK886WdkuZ1HqA==",
+      "path": "microsoft.extensions.options.configurationextensions/11.0.1",
+      "hashPath": "microsoft.extensions.options.configurationextensions.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Telemetry/11.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bkoAv0zahmF18r8xNStTf3TI4UmNFvaQvUZ1IDVITp7yDj0fY36mB1LT+Nr/YoXUpZB+/lS73gg1fNj+BxxxEg==",
+      "path": "microsoft.extensions.telemetry/11.1.0",
+      "hashPath": "microsoft.extensions.telemetry.11.1.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Telemetry.Abstractions/11.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7DNtZVxihWDdqE8pXrD1T/lZ5o49rv1u12wdD+Jv/PIRDfE5nA6UCFk6PUwH2/gdZAv3QIciSZEI/PTEwBxZxQ==",
+      "path": "microsoft.extensions.telemetry.abstractions/11.1.0",
+      "hashPath": "microsoft.extensions.telemetry.abstractions.11.1.0.nupkg.sha512"
+    },
+    "OPCFoundation.NetStandard.Opc.Ua.Configuration/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zPK7aB2mS4msOOG0aCSvNuiLo7Z71RFq6C0LnY8gjeIz2K2l2Wb/y802q/sJYXKSmtxJjzrl+SIBqaA6QIK1pA==",
+      "path": "opcfoundation.netstandard.opc.ua.configuration/2.0.4",
+      "hashPath": "opcfoundation.netstandard.opc.ua.configuration.2.0.4.nupkg.sha512"
+    },
+    "OPCFoundation.NetStandard.Opc.Ua.Core/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-69/Y/ZcPY2Fi2NrRe82/ZQtL927qJCCdI1rOpu6HCQbnPlvu8l9W/G8GVrPT7LWvEOr8enb8FE3rGXyYPjDEZQ==",
+      "path": "opcfoundation.netstandard.opc.ua.core/2.0.4",
+      "hashPath": "opcfoundation.netstandard.opc.ua.core.2.0.4.nupkg.sha512"
+    },
+    "OPCFoundation.NetStandard.Opc.Ua.Core.Schema/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JTK9M8qyUFCO1dX1qwcnP5rWzdIsFLg72Jco2420OMNKPpE2YcLukj9rIwuBS8Y2GhwaMF8AmKGi6rvnjp1g5w==",
+      "path": "opcfoundation.netstandard.opc.ua.core.schema/2.0.4",
+      "hashPath": "opcfoundation.netstandard.opc.ua.core.schema.2.0.4.nupkg.sha512"
+    },
+    "OPCFoundation.NetStandard.Opc.Ua.Core.Types/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hADjdyRtySXuoRrBFeB1Mr/JCKL+HBjtdhvb+9KW/UvN6QIUPPhaPC6NGAnY50944TmgICEfM5qhwlT4stXvsg==",
+      "path": "opcfoundation.netstandard.opc.ua.core.types/2.0.4",
+      "hashPath": "opcfoundation.netstandard.opc.ua.core.types.2.0.4.nupkg.sha512"
+    },
+    "OPCFoundation.NetStandard.Opc.Ua.Security.Certificates/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/8kMZE6q9qy3p0Sy+MISEwoOQAUSIE5bET63BJIyLBxi5TFKQ2u30EgsoGHV+TiF3ZYySi0fVomkFUEFfv2ksw==",
+      "path": "opcfoundation.netstandard.opc.ua.security.certificates/2.0.4",
+      "hashPath": "opcfoundation.netstandard.opc.ua.security.certificates.2.0.4.nupkg.sha512"
+    },
+    "OPCFoundation.NetStandard.Opc.Ua.Server/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XixZq/QhKPiGhg+lJnRM4OpQJU5HL+3xvx2TcO/klL7d3Z78MzBGgaptGhobiabkL8PgGGm9exL1dLo0MR1TUw==",
+      "path": "opcfoundation.netstandard.opc.ua.server/2.0.4",
+      "hashPath": "opcfoundation.netstandard.opc.ua.server.2.0.4.nupkg.sha512"
+    },
+    "OPCFoundation.NetStandard.Opc.Ua.Types/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-u1vf0i5DL86Bl2aGfVl+F7JYp6UCHcq1T8KV3c04JheLut8M/aip11ZVkelphy4zR2vn1Jokz2FnssCVecjLuA==",
+      "path": "opcfoundation.netstandard.opc.ua.types/2.0.4",
+      "hashPath": "opcfoundation.netstandard.opc.ua.types.2.0.4.nupkg.sha512"
+    },
+    "System.Diagnostics.EventLog/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Wv979ZuULHO6tPZKue5W5BHfDUQ5CraE5R5YlcFyzruqTssOT4ePSmo1Y6aTCHZu3WF6LukqeXQ+OOKwsgvxXg==",
+      "path": "system.diagnostics.eventlog/11.0.1",
+      "hashPath": "system.diagnostics.eventlog.11.0.1.nupkg.sha512"
+    },
+    "System.Threading.RateLimiting/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LXEmKYNAGNlkkkqNgsJlEJ9L/oWkRk9eV8vGE+8qXjeM9cQWxqXPchIz1ArPDX/ajskYFOuUhsQy32HIDMAOHQ==",
+      "path": "system.threading.ratelimiting/11.0.1",
+      "hashPath": "system.threading.ratelimiting.11.0.1.nupkg.sha512"
+    }
+  }
+}

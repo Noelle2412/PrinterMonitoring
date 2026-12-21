@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/PrinterSimulator/PrinterSimulator.csproj" />
+  </Folder>
+  <Folder Name="/src/PrinerMonitoring.Backend/">
+    <Project Path="src/PrinerMonitoring.Backend/PrinterMonitoring.Backend.csproj" />
+  </Folder>
+</Solution>
